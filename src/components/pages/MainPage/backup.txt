@@ -1,0 +1,15 @@
+
+        <View style={tw`border border-red-500 flex-col  justify-between mt-6`}>
+          <View style={tw`flex-row w-full h-[3.2rem]`}>
+            <View style={tw`w-1/2 border rounded-t-xl `}>
+              <Text>Same Drop-off</Text>
+            </View>
+            <View style={tw`w-1/2 border bg-white rounded-t-xl `}>
+              <Text>Same Drop-off</Text>
+            </View>
+          </View>
+          {/*  */}
+          <View
+            style={tw`bg-white flex-1 border border-blue-500 h-[4rem]`}
+          ></View>
+        </View>
